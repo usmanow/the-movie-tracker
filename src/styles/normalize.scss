@@ -53,6 +53,12 @@ textarea,
 select,
 button {
   font: inherit;
+  border: none;
+  outline: none;
+}
+
+button:focus-visible {
+  outline: auto;
 }
 
 html {
